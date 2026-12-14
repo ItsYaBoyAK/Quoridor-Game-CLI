@@ -93,5 +93,6 @@ W 5 d v    # Vertical wall in groove 'd' blocking rows 5 and 6
 ├── wallputter.c      # Validates and places 2-block horizontal/vertical walls
 ├── blockchecker.c    # DFS pathfinding check to prevent completely trapping a player
 ├── printboard.c      # Renders the ASCII banner, 17×17 board, instructions, and HUD
+├── LICENSE           # Gives the open source license 
 └── README.md         # Project documentation
 ```
